@@ -14,10 +14,10 @@ const SOURCE_LABELS: Record<SourceKey, string> = {
 };
 
 const SOURCE_DESCRIPTIONS: Record<SourceKey, string> = {
-  aronah: "Australian Register of Naturopaths & Herbalists",
-  atms: "Australian Traditional Medicine Society",
-  nhaa: "Naturopaths & Herbalists Association of Australia",
-  anpa: "Australian Naturopathic Practitioners Association",
+  aronah: "Site currently unreachable — returns 0 results",
+  atms: "Member search requires login — returns 0 results",
+  nhaa: "Naturopaths & Herbalists Association of Australia ✓ works",
+  anpa: "Directory behind member login — returns 0 results",
 };
 
 export default function Home() {
